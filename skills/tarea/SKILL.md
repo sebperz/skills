@@ -1,6 +1,6 @@
 ---
 name: tarea
-description: Entrega universitaria en HTML con formato propio (Calibri 12, Roboto Mono para código, título centrado +3 con nombre a la derecha).
+description: Entrega universitaria en HTML con formato propio (Calibri 12, Roboto Mono para código, título centrado +3 con nombre opcional a la derecha).
 disable-model-invocation: true
 ---
 
@@ -17,8 +17,8 @@ Genera una entrega universitaria como archivo `.html` autocontenido.
 
 - Márgenes 2 cm; interlineado 1.5.
 - Base Calibri 12 pt. Código y fórmulas matemáticas en Roboto Mono.
-- Título: 15 pt, centrado, negrita. Debajo, a la derecha, **Juan Sebastian Perez Galvis** en negrita cursiva.
-- Tres niveles de subtítulo, nada más:
+- Título: 15 pt, centrado, negrita. Si se proporciona un nombre, este va debajo del título a la derecha, en negrita y cursiva con el tamaño de letra normal.
+- Tres niveles de subtítulo, nada más, todos con el tamaño de letra normal (12 pt):
   1. Negrita, a la izquierda, con salto de línea.
   2. Negrita cursiva, con salto de línea.
   3. Negrita cursiva, sin salto de línea: el párrafo sigue en la misma línea.
@@ -28,9 +28,9 @@ Genera una entrega universitaria como archivo `.html` autocontenido.
 body { font-family: Calibri, Arial, sans-serif; font-size: 12pt; line-height: 1.5; }
 code, pre { font-family: "Roboto Mono", Consolas, monospace; }
 .titulo { font-size: 15pt; font-weight: bold; text-align: center; }
-.nombre { font-weight: bold; font-style: italic; text-align: right; }
-h2 { font-weight: bold; }
-h3 { font-weight: bold; font-style: italic; }
+.nombre { font-weight: bold; font-style: italic; text-align: right; font-size: 12pt; }
+h2 { font-weight: bold; font-size: 12pt; }
+h3 { font-weight: bold; font-style: italic; font-size: 12pt; }
 ```
 
 Nivel 3 va dentro del párrafo: `<p><strong><em>Subtítulo.</em></strong> texto…</p>`.

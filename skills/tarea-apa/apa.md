@@ -17,6 +17,8 @@ Título en negrita centrado en la mitad superior. Debajo, centrados y a doble es
 
 ## Títulos (5 niveles)
 
+Todos los niveles usan la **misma fuente y el mismo tamaño** que el cuerpo (p. ej., Times New Roman 12), nunca un tamaño mayor ni una fuente distinta. Sin numerar ni etiquetar con letras. No se saltan niveles: si usas el nivel 3, deben existir los niveles 1 y 2. Los niveles 4 y 5 van sangrados (1.27 cm) dentro del párrafo, no como línea aparte.
+
 1. Centrado, negrita, Title Case.
 2. A la izquierda, negrita, Title Case.
 3. A la izquierda, negrita cursiva, Title Case.
